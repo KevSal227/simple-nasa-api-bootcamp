@@ -2,6 +2,8 @@
 
 <img width="1138" height="568" alt="Simple NASA" src="https://github.com/user-attachments/assets/a4fe0d0d-78bb-4227-99ff-e1ed8d86e264" />
 
+## Link to project
+https://kevsal227.github.io/simple-nasa-api-bootcamp/
 
 ## About the Project
 
